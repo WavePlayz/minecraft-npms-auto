@@ -14,12 +14,12 @@ beta
 
 preview
 ```
-2.13.0-rc.1.27.0-preview.20
+2.13.0-rc.1.27.0-preview.22
 ```
 
 preview beta
 ```
-2.14.0-beta.1.27.0-preview.20
+2.14.0-beta.1.27.0-preview.22
 ```
 </details>
 
@@ -38,12 +38,12 @@ beta
 
 preview
 ```
-2.5.0-rc.1.27.0-preview.20
+2.5.0-rc.1.27.0-preview.22
 ```
 
 preview beta
 ```
-2.6.0-beta.1.27.0-preview.20
+2.6.0-beta.1.27.0-preview.22
 ```
 </details>
 
@@ -67,7 +67,7 @@ null
 
 preview beta
 ```
-1.0.0-beta.1.27.0-preview.20
+1.0.0-beta.1.27.0-preview.22
 ```
 </details>
 
@@ -91,7 +91,7 @@ preview
 
 preview beta
 ```
-1.0.0-beta.1.27.0-preview.20
+1.0.0-beta.1.27.0-preview.22
 ```
 </details>
 
@@ -115,7 +115,7 @@ null
 
 preview beta
 ```
-1.0.0-beta.1.27.0-preview.20
+1.0.0-beta.1.27.0-preview.22
 ```
 </details>
 
@@ -139,7 +139,7 @@ null
 
 preview beta
 ```
-1.0.0-beta.1.27.0-preview.20
+1.0.0-beta.1.27.0-preview.22
 ```
 </details>
 
@@ -163,7 +163,7 @@ null
 
 preview beta
 ```
-0.1.0-beta.1.27.0-preview.20
+0.1.0-beta.1.27.0-preview.22
 ```
 </details>
 
