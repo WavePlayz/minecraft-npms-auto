@@ -9,7 +9,7 @@ stable
 
 beta
 ```
-2.13.0-beta.1.26.70-stable
+2.13.0-beta.1.26.71-stable
 ```
 
 preview
@@ -33,7 +33,7 @@ stable
 
 beta
 ```
-2.5.0-beta.1.26.70-stable
+2.5.0-beta.1.26.71-stable
 ```
 
 preview
@@ -57,7 +57,7 @@ null
 
 beta
 ```
-1.0.0-beta.1.26.70-stable
+1.0.0-beta.1.26.71-stable
 ```
 
 preview
@@ -81,7 +81,7 @@ stable
 
 beta
 ```
-1.0.0-beta.1.26.70-stable
+1.0.0-beta.1.26.71-stable
 ```
 
 preview
@@ -105,7 +105,7 @@ stable
 
 beta
 ```
-1.0.0-beta.1.26.70-stable
+1.0.0-beta.1.26.71-stable
 ```
 
 preview
@@ -129,7 +129,7 @@ stable
 
 beta
 ```
-1.0.0-beta.1.26.70-stable
+1.0.0-beta.1.26.71-stable
 ```
 
 preview
@@ -153,7 +153,7 @@ null
 
 beta
 ```
-0.1.0-beta.1.26.70-stable
+0.1.0-beta.1.26.71-stable
 ```
 
 preview
